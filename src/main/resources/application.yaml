@@ -1,0 +1,18 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        use_sql_comments: true
+        #dialect: org.hibernate.dialect.MySQLDialect
+
+  datasource:
+    url: jdbc:mysql://13.124.47.153:3306/spring_library
+    username: root
+    password: ivill0080@
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    show-sql: true
+    defer-datasource-initialization: true
